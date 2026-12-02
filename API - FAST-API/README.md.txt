@@ -7,25 +7,25 @@ Nama Repository: Tugas-Akhir-IS
 
 Pembagian Tugas dan Nama Branch Tiap Anggota
 
-Naim (Back-End)
+1. Naim (Back-End)
 - Nama Branch: fitur-be-login
 - Tugas: Menyiapkan repository, mengatur CORS, serta membuat sistem login dan token JWT.
 - Perintah buat branch: git checkout -b fitur-be-login
 - Perintah push branch: git push origin fitur-be-login
 
-Fikri (Back-End)
+2. Fikri (Back-End)
 - Nama Branch: fitur-be-barang
 - Tugas: Membuat fitur tambah, lihat, ubah, dan hapus data stock barang serta struktur data barang.
 - Perintah buat branch: git checkout -b fitur-be-barang
 - Perintah push branch: git push origin fitur-be-barang
 
-Halilul (Front-End)
+3. Halilul (Front-End)
 - Nama Branch: fitur-fe-login
 - Tugas: Mengatur alamat API, membuat halaman login JWT, tata letak utama, dan pengiriman token.
 - Perintah buat branch: git checkout -b fitur-fe-login
 - Perintah push branch: git push origin fitur-fe-login
 
-Agung (Front-End)
+4. Agung (Front-End)
 - Nama Branch: fitur-fe-barang
 - Tugas: Membuat halaman dashboard stock barang, tabel data, pratinjau JSON, serta form tambah, ubah, dan hapus data.
 - Perintah buat branch: git checkout -b fitur-fe-barang
